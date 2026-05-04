@@ -1,3 +1,4 @@
+"use client";
 import { useAppContext } from "./contexto/AppContext";
 
 export default function Home() {
